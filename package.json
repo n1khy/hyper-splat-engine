@@ -23,7 +23,7 @@
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/nff747/hyper-splat-engine.git"
+    "url": "https://github.com/n1khy/hyper-splat-engine.git"
   },
   "devDependencies": {
     "typescript": "^5.4.0",
