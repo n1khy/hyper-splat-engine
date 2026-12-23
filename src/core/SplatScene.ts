@@ -1,8 +1,7 @@
-import { SplatVertex, EngineConfig, CameraUniforms } from './types';
-import { VRAMVirtualizer } from '../streaming/VRAMVirtualizer';
-import { sortSplatsByDepth } from '../math/sorting';
-import { compute3DCovariance, project2DCovariance } from '../math/covariance';
-import { ScratchMemoryPool } from './ScratchMemoryPool';
+import type { SplatVertex, EngineConfig, CameraUniforms } from './types.js';
+import { VRAMVirtualizer } from '../streaming/VRAMVirtualizer.js';
+import { sortSplatsByDepth } from '../math/sorting.js';
+import { ScratchMemoryPool } from './ScratchMemoryPool.js';
 
 export class SplatScene {
   private splats: SplatVertex[] = [];

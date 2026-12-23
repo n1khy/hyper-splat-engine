@@ -1,4 +1,4 @@
-import { SplatChunkDescriptor } from '../core/types';
+import type { SplatChunkDescriptor } from '../core/types.js';
 
 export class VRAMVirtualizer {
   private maxVramBytes: number;

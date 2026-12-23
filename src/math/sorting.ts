@@ -25,8 +25,8 @@ export function sortSplatsByDepth(
 
   for (let i = 0; i < count; i++) {
     const rawVal = depths[i];
-    // Security & Numeric Guard: Neutralize NaNs, Infs, and Subnormals to 0 or MAX_FLOAT
-    const safeVal = Number.isFinite(rawVal) ? Math.max(0.0, rawVal) : (Number.isNaN(rawVal) ? 0.0 : 1e9);
+    // Security & Numeric Guard: Neutralize NaNs, Infs, and negative values to 0 or 1e9
+    const safeVal = Number.isFinite(rawVal) ? Math.max(0.0, rawVal) : (rawVal === Infinity ? 1e9 : 0.0);
     floatView[i] = safeVal;
     const u = u32Keys[i];
     // If sign bit set, invert all bits; otherwise flip sign bit
