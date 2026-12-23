@@ -1,6 +1,0 @@
-services:
-  hyper-splat-engine:
-    build: .
-    container_name: hyper-splat-engine-dev
-    volumes:
-      - .:/app
