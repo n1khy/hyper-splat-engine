@@ -1,5 +1,7 @@
 # hyper-splat-engine
 
+> **Working with `.glb` models too?** Check why a 3D file crashes phones and shrink it locally with **[3D Model Doctor](https://products.lunarparadox.com/xray)** (zero uploads).
+
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 Lightweight TypeScript library for CPU-side 3D Gaussian Splatting math, depth sorting, LRU VRAM paging, and a starter WGSL billboard shader.
